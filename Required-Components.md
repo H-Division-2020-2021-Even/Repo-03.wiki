@@ -1,1 +1,12 @@
-.
+|S.no|Components|Principle/Mechanism|Links|
+|----|----------|-------------------|-----|
+|1|Arduino Mega 2560|It is a Microcontroller which can be programmed to perform a certain task|https://www.arduino.cc/en/guide/introduction|
+|2|Acrylic Sheets|Acrylic is a transparent plastic material with outstanding strength and stiffness.|https://www.kapoorplastics.com/acrylic-sheet.php|
+|3|Pill Containers|A container used to store medications in it.|https://en.wikipedia.org/wiki/Pill_organizer|
+|4|DS3231 RTC Module|The DS3231 RTC module Precise Real-Time Clock Module is a low-cost, extremely accurate I²C real-time clock (RTC)|https://lastminuteengineers.com/ds3231-rtc-arduino-tutorial/|
+|5|Servo Motor|A servo motor is a type of motor that can rotate with great precision. Normally this type of motor consists of a control circuit that provides feedback on the current position of the motor shaft, this feedback allows the servo motors to rotate with great precision.|https://www.kollmorgen.com/en-us/blogs/_blog-in-motion/articles/how-servo-motors-work/|
+|6|LCD Display|A liquid crystal display or LCD draws its definition from its name itself.|https://www.elprocus.com/ever-wondered-lcd-works/#:~:text=The%20liquid%20crystal%20display%20screen,use%20of%20cathode%20ray%20tube.|
+|7|Keypad|Keypads allow users to input data while a program is running. ... A 12-button keypad has three columns and four row. Pressing a button will short one of the row outputs to one of the column outputs. From this information, the Arduino can determine which button was pressed.|https://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/|
+|8|IR Sensor|An IR sensor is an electronic instrument that scans IR signals|https://www.instructables.com/id/Using-Infrared-Sensor-With-Arduino/|
+|9|Speaker|The Arduino generates a signal and outputs it through the Digital pins.This drives the speaker connected to the pin to create sound.|https://maker.pro/arduino/projects/arduino-speaker#:~:text=The%20Arduino%20generates%20a%20signal,movie%20'Ennu%20Ninte%20Moideen'.|
+|10|Power Supply|A power supply is an electrical device that supplies electric power to an electrical load.|https://en.wikipedia.org/wiki/Power_supply|
