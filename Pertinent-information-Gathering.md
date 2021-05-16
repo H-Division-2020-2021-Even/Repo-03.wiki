@@ -64,3 +64,16 @@ Reference videos:[1]-https://www.youtube.com/watch?v=0gYyqYY8B-M
 |8|IR Sensor|An IR sensor is an electronic instrument that scans IR signals|https://www.instructables.com/id/Using-Infrared-Sensor-With-Arduino/|
 |9|Speaker|The Arduino generates a signal and outputs it through the Digital pins.This drives the speaker connected to the pin to create sound.|https://maker.pro/arduino/projects/arduino-speaker#:~:text=The%20Arduino%20generates%20a%20signal,movie%20'Ennu%20Ninte%20Moideen'.|
 |10|Power Supply|A power supply is an electrical device that supplies electric power to an electrical load.|https://en.wikipedia.org/wiki/Power_supply|
+# Cost Estimation
+|S.no|Component|COST|
+|----|---------|----|
+|1|Arduino Mega 2560 and USB cable|1200/-|
+|2|IR Proximity Sensor|65/-|
+|3|Servo Motor|150/-|
+|4|DS3231 RTC module|250/-|
+|5|LCD Display|200/-|
+|6|Keypad|165/-|
+|7|Power Supply|110/-|
+|8|Speaker|150/-|
+|9|Other components|300/-|
+|TOTAL||2590/-|
