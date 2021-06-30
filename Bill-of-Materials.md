@@ -10,7 +10,7 @@
 |7|Microcontroller|Ardino Mega|AT2560|1|
 |8|Casing for Microcontroller|Acrylic Sheet|Tough and high strength,Dimensions:105mmx55mm|1|
 |9| L Clamps|Hard Aluminium|35x30mm,Weight;6g|27|
-|10|Syrup Container|Glass|Quantity:100ml|2|
+|10|Syrup Container|Glass|Hyginic,Quantity:100ml|2|
 |11|Syrup Cap Holder|Plastic|Height=3cm|2|
 |12|LCD Display|Standard|80mmx36mm|1|
 |13|Keypad|Standard|4x4|1|
@@ -24,3 +24,4 @@
 |21|Side Part in casing|Acrylic Sheet|Tough and high strength,Dimensions:1.8ftx0.8ft|1|
 |22|Hinge 1|Plastic||1|
 |23|Hinge 2|Plastic||1|
+|24|Water Level Sensor|Standard|Sensor type:Analog,Dimensions:65mmx20mmx8mm,Humidity:10%-90% non condensing|2|
