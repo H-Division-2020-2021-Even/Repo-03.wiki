@@ -15,7 +15,7 @@
 |12|LCD Display|Standard|80mmx36mm|1|
 |13|Keypad|Standard|4x4|1|
 |14|Push Button|Standard|4.5mmx6mm|1|
-|15|LED light|Standard|3mmx5mm|1|
+|15|LED light|Standard|3mmx5mm (Red and Green)|2|
 |16|Base for casing|Acrylic sheet|Tough and high strength,Dimensions:300mmx350x10mm|1|
 |17|Base-2|Acrylic sheet|Tough and high strength,Dimensions:350mmx50x3mm|1|
 |18|Bottom on which syrup cap holders are placed|Acrylic Sheet|Tough and high strength,Dimensions:300mmx350x3mm|1|
