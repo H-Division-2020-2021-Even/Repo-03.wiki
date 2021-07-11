@@ -54,3 +54,13 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/Screenshot%20(115).png)
 ### L clamp
 ![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/Screenshot%202021-07-11%20180031.png)
+
+
+
+# Flow chart-Sub System wise
+## Dispensing Unit
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/1.png)
+## User Interface Unit
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/2.png)
+## User Notification Unit
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/3.png)
