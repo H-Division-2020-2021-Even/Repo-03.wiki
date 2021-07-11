@@ -64,3 +64,11 @@
 ![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/2.png)
 ## User Notification Unit
 ![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/3.png)
+
+# Circuit Diagram-Sub system-wise
+## Dispensing Unit
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/Sub%20system%201.png)
+## User Interface Unit
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/Sub%20system%202.png)
+## User Notification Unit
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/Subsystem%203.png)
