@@ -33,7 +33,7 @@
 |8|Casing for Microcontroller|Acrylic Sheet|Dimensions:105mmx55mm|1|------|
 |9| L Clamps|Hard Aluminium|35x30mm,Weight;6g|27|-------|
 |10|Syrup Container|Plastic|Quantity:100ml|2|-----|
-|11|Syrup Cap Holder|Plastic|Height=3cm|2|------|
+|11|Container to place the syrup Bearer|Plastic|Height=3cm|2|------|
 |12|LCD Display|------|80mmx36mm|1|-----|
 |13|Keypad|------|4x4|1|-----|
 |14|Push Button|------|4.5mmx6mm|1|------|
@@ -46,4 +46,4 @@
 |21|Side Part in casing|Acrylic Sheet|Dimensions:500mmx300, Thickness:3mm|1|------|
 |22|Hinge 1|Plastic|Dimensions:294mmx344x50mm|1|------|
 |23|Hinge 2|Plastic|Dimensions:294mmx344x3mm|1|-----|
-|24|Ultrasonic Sensor|------||2|------|
+|24|Ultrasonic Sensor|------|Voltage:5V,DC,Detection distance:2cm-4cm,High precision:upto0.3cm|2|------|
