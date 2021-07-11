@@ -17,3 +17,5 @@
 
 # Flow Chart
 ![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/4..png)
+# Circuit Diagram
+![](https://github.com/H-Division-2020-2021-Even/Repo-03/blob/main/Integrated.png)
